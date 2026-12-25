@@ -1,0 +1,319 @@
+<?xml version="1.0"?>
+<Project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:smcext="https://www.ia.omron.com/Smc" xsi:schemaLocation="https://www.ia.omron.com/Smc IEC61131_10_Ed1_0_SmcExt1_0_Spc1_0.xsd" schemaVersion="1" xmlns="www.iec.ch/public/TC65SC65BWG7TF10">
+  <FileHeader companyName="smcint" productName="smcint demo" productVersion="1.0.0.0" />
+  <ContentHeader name="smcint-demo" creationDateTime="2026-11-29T12:00:00">
+    <AddDataInfo>
+      <Info name="https://www.ia.omron.com/Smc IEC61131_10_Ed1_0_SmcExt1_0_Spc1_0.xsd" vendor="https://www.ia.omron.com/Smc" />
+    </AddDataInfo>
+  </ContentHeader>
+  <Types>
+    <GlobalNamespace>
+      <DataTypeDecl name="E_Mode">
+        <Documentation xsi:type="SimpleText">operating mode</Documentation>
+        <UserDefinedTypeSpec xsi:type="EnumTypeWithNamedValueSpec">
+          <Enumerator name="Idle" value="0" />
+          <Enumerator name="Run" value="1" />
+          <Enumerator name="Fault" value="2" />
+          <BaseType>DINT</BaseType>
+        </UserDefinedTypeSpec>
+      </DataTypeDecl>
+      <DataTypeDecl name="ST_Motor">
+        <Documentation xsi:type="SimpleText">what one motor reports</Documentation>
+        <UserDefinedTypeSpec xsi:type="StructTypeSpec">
+          <Member name="Speed">
+            <Documentation xsi:type="SimpleText">actual speed</Documentation>
+            <Type>
+              <TypeName>REAL</TypeName>
+            </Type>
+          </Member>
+          <Member name="Running">
+            <Type>
+              <TypeName>BOOL</TypeName>
+            </Type>
+          </Member>
+          <Member name="Fault">
+            <Type>
+              <TypeName>BOOL</TypeName>
+            </Type>
+          </Member>
+        </UserDefinedTypeSpec>
+      </DataTypeDecl>
+      <DataTypeDecl name="U_Word">
+        <Documentation xsi:type="SimpleText">one word seen two ways</Documentation>
+        <UserDefinedTypeSpec xsi:type="StructTypeSpec" overlap="true">
+          <Member name="Raw">
+            <Type>
+              <TypeName>WORD</TypeName>
+            </Type>
+          </Member>
+          <Member name="Low">
+            <Type>
+              <TypeName>BYTE</TypeName>
+            </Type>
+          </Member>
+        </UserDefinedTypeSpec>
+      </DataTypeDecl>
+      <Program name="PRG_Demo">
+        <Documentation xsi:type="SimpleText">runs one motor according to the mode</Documentation>
+        <UsingDirective>Demo\Drive</UsingDirective>
+        <ExternalVars>
+          <Variable name="g_Mode">
+            <Type>
+              <TypeName>E_Mode</TypeName>
+            </Type>
+          </Variable>
+          <Variable name="g_Motor">
+            <Type>
+              <TypeName>ST_Motor</TypeName>
+            </Type>
+          </Variable>
+          <Variable name="g_Enable">
+            <Type>
+              <TypeName>BOOL</TypeName>
+            </Type>
+          </Variable>
+          <Variable name="g_Speed">
+            <Type>
+              <TypeName>REAL</TypeName>
+            </Type>
+          </Variable>
+        </ExternalVars>
+        <Vars accessSpecifier="private">
+          <Variable name="Motor1">
+            <Documentation xsi:type="SimpleText">the conveyor motor</Documentation>
+            <Type>
+              <TypeName>Demo\Drive\FB_Motor</TypeName>
+            </Type>
+          </Variable>
+          <Variable name="計數">
+            <Documentation xsi:type="SimpleText">運轉中的掃描次數</Documentation>
+            <Type>
+              <TypeName>DINT</TypeName>
+            </Type>
+          </Variable>
+        </Vars>
+        <MainBody>
+          <BodyContent xsi:type="ST">
+            <ST>// 示範程式：依模式控制馬達
+CASE g_Mode OF
+    E_Mode#Idle:
+        g_Enable := FALSE;
+    E_Mode#Run:
+        g_Enable := TRUE;
+    E_Mode#Fault:
+        g_Enable := FALSE;
+END_CASE;
+
+Motor1(Enable := g_Enable, Speed := g_Speed, Data := g_Motor);
+
+IF Motor1.Running THEN
+    計數 := 計數 + 1;
+END_IF;</ST>
+          </BodyContent>
+        </MainBody>
+      </Program>
+      <NamespaceDecl name="Demo">
+        <NamespaceDecl name="Math">
+          <Function name="FC_Clamp">
+            <Documentation xsi:type="SimpleText">keeps a value between two limits</Documentation>
+            <ResultType>
+              <TypeName>REAL</TypeName>
+            </ResultType>
+            <Parameters>
+              <InputVars>
+                <Variable name="EN" orderWithinParamSet="0">
+                  <Type>
+                    <TypeName>BOOL</TypeName>
+                  </Type>
+                </Variable>
+                <Variable name="Value" orderWithinParamSet="1">
+                  <Type>
+                    <TypeName>REAL</TypeName>
+                  </Type>
+                </Variable>
+                <Variable name="Low" orderWithinParamSet="2">
+                  <Type>
+                    <TypeName>REAL</TypeName>
+                  </Type>
+                </Variable>
+                <Variable name="High" orderWithinParamSet="3">
+                  <Type>
+                    <TypeName>REAL</TypeName>
+                  </Type>
+                </Variable>
+              </InputVars>
+              <OutputVars>
+                <Variable name="ENO" orderWithinParamSet="4">
+                  <Type>
+                    <TypeName>BOOL</TypeName>
+                  </Type>
+                </Variable>
+              </OutputVars>
+            </Parameters>
+            <MainBody>
+              <BodyContent xsi:type="ST">
+                <ST>IF Value &lt; Low THEN
+    FC_Clamp := Low;
+ELSIF Value &gt; High THEN
+    FC_Clamp := High;
+ELSE
+    FC_Clamp := Value;
+END_IF;</ST>
+              </BodyContent>
+            </MainBody>
+          </Function>
+        </NamespaceDecl>
+        <NamespaceDecl name="Drive">
+          <FunctionBlock name="FB_Motor">
+            <Documentation xsi:type="SimpleText">starts a motor after a delay and limits its speed</Documentation>
+            <UsingDirective>Demo\Math</UsingDirective>
+            <Parameters>
+              <InputVars>
+                <Variable name="Enable" orderWithinParamSet="0">
+                  <Documentation xsi:type="SimpleText">run request</Documentation>
+                  <Type>
+                    <TypeName>BOOL</TypeName>
+                  </Type>
+                </Variable>
+                <Variable name="Speed" orderWithinParamSet="1">
+                  <Documentation xsi:type="SimpleText">requested speed</Documentation>
+                  <Type>
+                    <TypeName>REAL</TypeName>
+                  </Type>
+                </Variable>
+              </InputVars>
+              <OutputVars>
+                <Variable name="Running" orderWithinParamSet="2">
+                  <Type>
+                    <TypeName>BOOL</TypeName>
+                  </Type>
+                </Variable>
+                <Variable name="Actual" orderWithinParamSet="3">
+                  <Type>
+                    <TypeName>REAL</TypeName>
+                  </Type>
+                </Variable>
+              </OutputVars>
+              <InoutVars>
+                <Variable name="Data" orderWithinParamSet="4">
+                  <Type>
+                    <TypeName>ST_Motor</TypeName>
+                  </Type>
+                </Variable>
+              </InoutVars>
+            </Parameters>
+            <Vars accessSpecifier="private">
+              <Variable name="StartTimer">
+                <Type>
+                  <TypeName>TON</TypeName>
+                </Type>
+              </Variable>
+              <Variable name="LastEnable">
+                <Type>
+                  <TypeName>BOOL</TypeName>
+                </Type>
+              </Variable>
+            </Vars>
+            <Vars retain="true" accessSpecifier="private">
+              <Variable name="Starts">
+                <Documentation xsi:type="SimpleText">how many times it was started</Documentation>
+                <Type>
+                  <TypeName>DINT</TypeName>
+                </Type>
+              </Variable>
+            </Vars>
+            <Vars constant="true" accessSpecifier="private">
+              <Variable name="StartDelay">
+                <Type>
+                  <TypeName>TIME</TypeName>
+                </Type>
+                <InitialValue>
+                  <SimpleValue value="T#500ms" />
+                </InitialValue>
+              </Variable>
+              <Variable name="MaxSpeed">
+                <Type>
+                  <TypeName>REAL</TypeName>
+                </Type>
+                <InitialValue>
+                  <SimpleValue value="100.0" />
+                </InitialValue>
+              </Variable>
+            </Vars>
+            <MainBody>
+              <BodyContent xsi:type="ST">
+                <ST>StartTimer(In := Enable, PT := StartDelay);
+Running := StartTimer.Q;
+
+IF Running THEN
+    Actual := FC_Clamp(Value := Speed, Low := REAL#0.0, High := MaxSpeed);
+ELSE
+    Actual := REAL#0.0;
+END_IF;
+
+IF Enable AND NOT LastEnable THEN
+    Starts := Starts + 1;
+END_IF;
+LastEnable := Enable;
+
+Data.Speed := Actual;
+Data.Running := Running;</ST>
+              </BodyContent>
+            </MainBody>
+          </FunctionBlock>
+        </NamespaceDecl>
+      </NamespaceDecl>
+    </GlobalNamespace>
+  </Types>
+  <Instances>
+    <Configuration name="ConfigurationName">
+      <Resource name="ResourceName" resourceTypeName="">
+        <GlobalVars>
+          <Variable name="g_Mode">
+            <Documentation xsi:type="SimpleText">selected mode</Documentation>
+            <Type>
+              <TypeName>E_Mode</TypeName>
+            </Type>
+          </Variable>
+          <Variable name="g_Motor">
+            <Type>
+              <TypeName>ST_Motor</TypeName>
+            </Type>
+          </Variable>
+          <Variable name="g_Enable">
+            <Type>
+              <TypeName>BOOL</TypeName>
+            </Type>
+          </Variable>
+          <Variable name="g_Speed">
+            <Documentation xsi:type="SimpleText">speed request</Documentation>
+            <Type>
+              <TypeName>REAL</TypeName>
+            </Type>
+            <InitialValue>
+              <SimpleValue value="50.0" />
+            </InitialValue>
+          </Variable>
+        </GlobalVars>
+        <GlobalVars retain="true">
+          <Variable name="g_Total">
+            <Documentation xsi:type="SimpleText">kept across power cycles</Documentation>
+            <Type>
+              <TypeName>DINT</TypeName>
+            </Type>
+          </Variable>
+        </GlobalVars>
+        <GlobalVars constant="true">
+          <Variable name="c_Version">
+            <Type>
+              <TypeName>UINT</TypeName>
+            </Type>
+            <InitialValue>
+              <SimpleValue value="1" />
+            </InitialValue>
+          </Variable>
+        </GlobalVars>
+      </Resource>
+    </Configuration>
+  </Instances>
+</Project>

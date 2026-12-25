@@ -1,0 +1,525 @@
+[
+{
+"id": "_File",
+"items": [
+{
+"id": "_Close"
+},
+{
+"id": "_Save"
+},
+{
+"id": "Save _As..."
+},
+{
+"id": "Save As _New Number..."
+},
+{
+"id": "_Import..."
+},
+{
+"id": "_Export..."
+},
+{
+"id": "Offline Co_mparison"
+},
+{
+"id": "Pa_ge Settings..."
+},
+{
+"id": "_Print..."
+},
+{
+"id": "P_roject Properties"
+},
+{
+"id": "E_xit"
+}
+]
+},
+{
+"id": "_Edit",
+"items": [
+{
+"id": "_Undo"
+},
+{
+"id": "_Redo"
+},
+{
+"id": "Cu_t"
+},
+{
+"id": "_Copy"
+},
+{
+"id": "_Paste"
+},
+{
+"id": "_Delete"
+},
+{
+"id": "Select _All"
+},
+{
+"id": "_Search and Replace..."
+},
+{
+"id": "Find Previous"
+},
+{
+"id": "Find Next"
+},
+{
+"id": "_Jump..."
+},
+{
+"id": "Jump to Multiview Explorer"
+}
+]
+},
+{
+"id": "_View",
+"items": [
+{
+"id": "_Multiview Explorer"
+},
+{
+"id": "Pro_ject Shortcut View"
+},
+{
+"id": "_Toolbox"
+},
+{
+"id": "_3D Visualizer"
+},
+{
+"id": "_Output Tab Page"
+},
+{
+"id": "_Watch Tab Page"
+},
+{
+"id": "Watch Tab Pa_ge(Table)"
+},
+{
+"id": "_Cross Reference Tab Page"
+},
+{
+"id": "_Build Tab Page"
+},
+{
+"id": "S_earch and Replace Results Tab Page"
+},
+{
+"id": "_Simulation Pane"
+},
+{
+"id": "_Differential Monitor"
+},
+{
+"id": "Programming Gro_up Tab Page"
+},
+{
+"id": "V_ariable Table"
+},
+{
+"id": "_Variable Manager..."
+},
+{
+"id": "Smart _Project Search"
+},
+{
+"id": "Rece_ntly Closed Windows"
+},
+{
+"id": "Clear Recentl_y Closed Windows History"
+},
+{
+"id": "_Zoom"
+},
+{
+"id": "Manage Window _Layout Templates..."
+},
+{
+"id": "_Reset Window Layout"
+}
+]
+},
+{
+"id": "_Insert",
+"items": [
+{
+"id": "Ci_rcuit Parts"
+},
+{
+"id": "Deri_ve Device"
+},
+{
+"id": "_Controller"
+},
+{
+"id": "Application Manager"
+},
+{
+"id": "Safety Network C_ontroller"
+},
+{
+"id": "_Drive"
+},
+{
+"id": "_HMI"
+},
+{
+"id": "M_easurement Sensor"
+},
+{
+"id": "_Vision Sensor"
+},
+{
+"id": "_Slave Terminal"
+},
+{
+"id": "_Program"
+},
+{
+"id": "_Function"
+},
+{
+"id": "Function _Block"
+},
+{
+"id": "_Axis Settings"
+},
+{
+"id": "Axes _Group Settings"
+},
+{
+"id": "CNC S_ettings"
+},
+{
+"id": "Robot Contro_l Setup"
+},
+{
+"id": "Ca_m Data Settings"
+},
+{
+"id": "Data _Trace"
+},
+{
+"id": "DB Co_nnection Settings"
+}
+]
+},
+{
+"id": "_Project",
+"items": [
+{
+"id": "_Check All Programs"
+},
+{
+"id": "Check _Selected Programs"
+},
+{
+"id": "_Build Controller"
+},
+{
+"id": "_Rebuild Controller"
+},
+{
+"id": "_Abort Build"
+},
+{
+"id": "_Memory Usage"
+},
+{
+"id": "Online _Edit"
+},
+{
+"id": "_Library"
+}
+]
+},
+{
+"id": "_Controller",
+"items": [
+{
+"id": "_Communications Setup..."
+},
+{
+"id": "Change De_vice"
+},
+{
+"id": "_Online"
+},
+{
+"id": "O_ffline"
+},
+{
+"id": "S_ynchronize..."
+},
+{
+"id": "Tr_ansfer..."
+},
+{
+"id": "_Mode"
+},
+{
+"id": "Mo_nitor"
+},
+{
+"id": "Stop Mo_nitoring"
+},
+{
+"id": "_Set/Reset"
+},
+{
+"id": "_Forced Refreshing"
+},
+{
+"id": "MC Test R_un"
+},
+{
+"id": "MC Monitor _Table..."
+},
+{
+"id": "CNC Coord_inate System Monitor Table"
+},
+{
+"id": "S_D Memory Card..."
+},
+{
+"id": "Controller Cloc_k..."
+},
+{
+"id": "Release A_ccess Right..."
+},
+{
+"id": "U_pdate CPU Unit Name..."
+},
+{
+"id": "Firm_ware Update Log..."
+},
+{
+"id": "S_ecurity"
+},
+{
+"id": "C_lear All Memory..."
+},
+{
+"id": "_Reset Controller..."
+}
+]
+},
+{
+"id": "_Simulation",
+"items": [
+{
+"id": "_Run"
+},
+{
+"id": "Run in PRO_GRAM mode"
+},
+{
+"id": "_Pause"
+},
+{
+"id": "_Stop"
+},
+{
+"id": "Step _Execution"
+},
+{
+"id": "Step _In"
+},
+{
+"id": "Step _Out"
+},
+{
+"id": "Continuous Step E_xecution"
+},
+{
+"id": "Exe_cute One Scan"
+},
+{
+"id": "_Jump to Current Position"
+},
+{
+"id": "Breakpoint _Window"
+},
+{
+"id": "Set/Clear _Breakpoint"
+},
+{
+"id": "Enable/_Disable Breakpoint"
+},
+{
+"id": "Clear _All Breakpoints"
+},
+{
+"id": "Ca_libration"
+},
+{
+"id": "Run in Execution Time Es_timation Mode"
+},
+{
+"id": "Transfer All _Variable Present Values"
+},
+{
+"id": "Run with NA Si_mulator..."
+},
+{
+"id": "Start _NS Integrated Simulation"
+},
+{
+"id": "Safety Integrated Sim_ulation"
+},
+{
+"id": "Use the OPC UA Server for the simulator"
+}
+]
+},
+{
+"id": "_Tools",
+"items": [
+{
+"id": "_Troubleshooting..."
+},
+{
+"id": "Event Log _Viewer..."
+},
+{
+"id": "EtherCAT Diagnosis/Statistics Information _Viewer..."
+},
+{
+"id": "_Backup"
+},
+{
+"id": "_Export Global Variables"
+},
+{
+"id": "_Comments for Variables and Data Types (For switching)"
+},
+{
+"id": "Export _Program Hash Code..."
+},
+{
+"id": "_Import ST Program..."
+},
+{
+"id": "IEC 61131-10 _XML",
+"sub": [
+{
+"id": "_Import..."
+}
+]
+},
+{
+"id": "IEC 62714 _AutomationML"
+},
+{
+"id": "Import _Motor sizing tool Results"
+},
+{
+"id": "SYSMAC _Gateway"
+},
+{
+"id": "_Update Configurations and Setup Transfer Data"
+},
+{
+"id": "Ether_Net/IP Connection Settings"
+},
+{
+"id": "_Launch External Application"
+},
+{
+"id": "Automation Playbac_k"
+},
+{
+"id": "Customize _Shortcut Keys..."
+},
+{
+"id": "_Option..."
+}
+]
+},
+{
+"id": "_Window",
+"items": [
+{
+"id": "_Close"
+},
+{
+"id": "_Float"
+},
+{
+"id": "Doc_k"
+},
+{
+"id": "New _Horizontal Tab Group"
+},
+{
+"id": "New _Vertical Tab Group"
+},
+{
+"id": "Move to _Next Tab Group"
+},
+{
+"id": "Move to _Previous Tab Group"
+},
+{
+"id": "Close All But _This"
+},
+{
+"id": "Close All Except Active _Device"
+},
+{
+"id": "Close A_ll"
+},
+{
+"id": "Close T_ab"
+},
+{
+"id": "Open Ne_xt Tab"
+},
+{
+"id": "Open P_revious Tab"
+}
+]
+},
+{
+"id": "_Help",
+"items": [
+{
+"id": "_Help Contents"
+},
+{
+"id": "_Instruction Reference"
+},
+{
+"id": "_System Defined Variable Reference"
+},
+{
+"id": "_Keyboard Mapping Reference"
+},
+{
+"id": "_Manual Download"
+},
+{
+"id": "_Video Manual"
+},
+{
+"id": "_Upgrading Information"
+},
+{
+"id": "_Rating & Feedback"
+},
+{
+"id": "_Online Registration..."
+},
+{
+"id": "_About Sysmac Studio"
+}
+]
+}
+]

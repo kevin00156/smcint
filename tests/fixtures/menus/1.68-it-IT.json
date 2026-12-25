@@ -1,0 +1,525 @@
+[
+{
+"id": "_File",
+"items": [
+{
+"id": "_Chiudi"
+},
+{
+"id": "_Salva"
+},
+{
+"id": "Salva _con nome..."
+},
+{
+"id": "S_alva con nuovo numero..."
+},
+{
+"id": "_Importa..."
+},
+{
+"id": "_Esporta..."
+},
+{
+"id": "Co_nfronto offline"
+},
+{
+"id": "Impostazioni pa_gina..."
+},
+{
+"id": "_Stampa..."
+},
+{
+"id": "P_roprietà progetto"
+},
+{
+"id": "_Esci"
+}
+]
+},
+{
+"id": "_Modifica",
+"items": [
+{
+"id": "_Annulla"
+},
+{
+"id": "_Ripeti"
+},
+{
+"id": "Tag_lia"
+},
+{
+"id": "_Copia"
+},
+{
+"id": "_Incolla"
+},
+{
+"id": "_Elimina"
+},
+{
+"id": "Seleziona _tutto"
+},
+{
+"id": "Trova e Sostituisci..."
+},
+{
+"id": "Cerca precedente"
+},
+{
+"id": "Cerca successivo"
+},
+{
+"id": "_Salta..."
+},
+{
+"id": "Passa a explorer multivista"
+}
+]
+},
+{
+"id": "_Visualizza",
+"items": [
+{
+"id": "Explorer multivista"
+},
+{
+"id": "Visualizzazione scelta rapida pro_getto"
+},
+{
+"id": "_Casella degli strumenti"
+},
+{
+"id": "Visualizer _3D"
+},
+{
+"id": "_Scheda Risultati"
+},
+{
+"id": "_Scheda Monitoraggio"
+},
+{
+"id": "Monitoragg_io(Tabella)"
+},
+{
+"id": "_Scheda Riferimenti incrociati"
+},
+{
+"id": "_Scheda Compilazione"
+},
+{
+"id": "Scheda Risultati T_rova e Sostituisci"
+},
+{
+"id": "Pannello _Simulazione"
+},
+{
+"id": "_Monitoraggio differenziale"
+},
+{
+"id": "Scheda gr_uppo di programmazione"
+},
+{
+"id": "Tabella _variabili"
+},
+{
+"id": "_Gestione variabili…"
+},
+{
+"id": "Ricerca _progetto intelligente"
+},
+{
+"id": "Ultime fi_nestre chiuse"
+},
+{
+"id": "Cancella cronolog_ia ultime finestre chiuse"
+},
+{
+"id": "_Zoom"
+},
+{
+"id": "Gestisci modelli _layout finestra..."
+},
+{
+"id": "Ripristina layout finestra"
+}
+]
+},
+{
+"id": "_Inserisci",
+"items": [
+{
+"id": "Componenti ci_rcuito"
+},
+{
+"id": "Dispositivo di derivazione"
+},
+{
+"id": "_Controllore"
+},
+{
+"id": "Gestore applicazione"
+},
+{
+"id": "C_ontrollore reti di sicurezza"
+},
+{
+"id": "_Drive"
+},
+{
+"id": "_HMI"
+},
+{
+"id": "S_ensore di misurazione"
+},
+{
+"id": "Sensore di _visione"
+},
+{
+"id": "_Terminale slave"
+},
+{
+"id": "_Programma"
+},
+{
+"id": "_Funzione"
+},
+{
+"id": "_Blocco funzione"
+},
+{
+"id": "_Impostazioni asse"
+},
+{
+"id": "Impostazioni _gruppo assi"
+},
+{
+"id": "Im_postazioni CNC"
+},
+{
+"id": "Impostazione contro_llo robot"
+},
+{
+"id": "Impostazioni dati ca_m"
+},
+{
+"id": "Registrazione _dati"
+},
+{
+"id": "Impostazioni di co_llegamento al database"
+}
+]
+},
+{
+"id": "_Progetto",
+"items": [
+{
+"id": "_Verifica tutti i programmi"
+},
+{
+"id": "Verifica programmi _selezionati"
+},
+{
+"id": "_Compila Controllore"
+},
+{
+"id": "_Ricompila Controllore"
+},
+{
+"id": "_Interrompi compilazione"
+},
+{
+"id": "Utilizzo _memoria"
+},
+{
+"id": "_Modifica online"
+},
+{
+"id": "_Libreria"
+}
+]
+},
+{
+"id": "_Controllore",
+"items": [
+{
+"id": "Configurazione _comunicazioni..."
+},
+{
+"id": "Cambia _dispositivo"
+},
+{
+"id": "_Online"
+},
+{
+"id": "O_ffline"
+},
+{
+"id": "S_incronizza..."
+},
+{
+"id": "Tr_asferisci..."
+},
+{
+"id": "_Modalità"
+},
+{
+"id": "Mo_nitoraggio"
+},
+{
+"id": "Arresta mo_nitoraggio"
+},
+{
+"id": "_Set/Reset"
+},
+{
+"id": "Aggiornamento _forzato"
+},
+{
+"id": "E_secuzione test MC"
+},
+{
+"id": "_Tabella monitor MC..."
+},
+{
+"id": "Tab_ella di monitoraggio del sistema di coordinate CNC"
+},
+{
+"id": "Memory Card S_D..."
+},
+{
+"id": "Orolo_gio del controllore..."
+},
+{
+"id": "Rilascia diritto di a_ccesso..."
+},
+{
+"id": "A_ggiorna nome CPU..."
+},
+{
+"id": "Log di aggiornamento firmware..."
+},
+{
+"id": "S_icurezza"
+},
+{
+"id": "C_ancella tutta la memoria..."
+},
+{
+"id": "_Riavvia Controllore..."
+}
+]
+},
+{
+"id": "_Simulazione",
+"items": [
+{
+"id": "_Esegui"
+},
+{
+"id": "Esegui in modalità PRO_GRAM"
+},
+{
+"id": "_Pausa"
+},
+{
+"id": "_Arresta"
+},
+{
+"id": "Esecuzione _step"
+},
+{
+"id": "Esegui _step"
+},
+{
+"id": "Esci da _step"
+},
+{
+"id": "Esecuzione step c_ontinua"
+},
+{
+"id": "Ese_gui una scansione"
+},
+{
+"id": "_Passa a posizione corrente"
+},
+{
+"id": "Finestra _punto di interruzione"
+},
+{
+"id": "Imposta/Cancella _punto di interruzione"
+},
+{
+"id": "Attiva/_disattiva il punto di interruzione"
+},
+{
+"id": "Cancella _tutti i punti di interruzione"
+},
+{
+"id": "Ca_librazione"
+},
+{
+"id": "Esegui in modalità di s_tima tempo di esecuzione"
+},
+{
+"id": "Valori attuali di Trasferisci tutte le _variabili"
+},
+{
+"id": "Esegui con si_mulatore NA..."
+},
+{
+"id": "Avvia simulazione integrata _NS"
+},
+{
+"id": "Sim_ulazione integrata di sicurezza"
+},
+{
+"id": "Utilizzare il server OPC UA per il simulatore"
+}
+]
+},
+{
+"id": "_Strumenti",
+"items": [
+{
+"id": "_Risoluzione dei problemi..."
+},
+{
+"id": "_Visualizzatore log eventi..."
+},
+{
+"id": "_Visualizzatore delle informazioni di diagnosi/statistiche EtherCAT..."
+},
+{
+"id": "_Esegui backup"
+},
+{
+"id": "_Esporta variabili globali"
+},
+{
+"id": "_Commenti per le variabili e i tipi di dati (per la commutazione)"
+},
+{
+"id": "Esporta _codice hash del programma..."
+},
+{
+"id": "_Importa programma ST…"
+},
+{
+"id": "IEC 61131-10 _XML",
+"sub": [
+{
+"id": "_Importa..."
+}
+]
+},
+{
+"id": "IEC 62714 _AutomationML"
+},
+{
+"id": "Importa risultati strumento di dimensionamento _Motor"
+},
+{
+"id": "SYSMAC _Gateway"
+},
+{
+"id": "_Aggiornare dati di trasferimento impostazioni e configurazioni"
+},
+{
+"id": "Impostazioni di collegamento Ether_Net/IP"
+},
+{
+"id": "Avvia app_licazione esterna"
+},
+{
+"id": "Riproduzione automa_zione"
+},
+{
+"id": "Personalizza ta_sti di scelta rapida..."
+},
+{
+"id": "_Opzioni..."
+}
+]
+},
+{
+"id": "_Finestra",
+"items": [
+{
+"id": "_Chiudi"
+},
+{
+"id": "Vir_gola mobile"
+},
+{
+"id": "Doc_k"
+},
+{
+"id": "Nuovo gruppo schede _orizzontali"
+},
+{
+"id": "Nuovo gruppo schede _verticali"
+},
+{
+"id": "Sposta a gruppo schede _successivo"
+},
+{
+"id": "Sposta a gruppo schede _precedente"
+},
+{
+"id": "Chiudi tutto _tranne questo"
+},
+{
+"id": "Chiudi tutto tranne il _dispositivo attivo"
+},
+{
+"id": "_Chiudi tutto"
+},
+{
+"id": "Chiudi _scheda"
+},
+{
+"id": "Apri sc_heda successiva"
+},
+{
+"id": "Apri scheda p_recedente"
+}
+]
+},
+{
+"id": "_Guida",
+"items": [
+{
+"id": "Sommario della _Guida"
+},
+{
+"id": "_Riferimento istruzioni"
+},
+{
+"id": "Riferimento variabile definita dal _sistema"
+},
+{
+"id": "Riferimento mappatura _tastiera"
+},
+{
+"id": "Download _manuale"
+},
+{
+"id": "_Manuale video"
+},
+{
+"id": "_Aggiornamento informazioni"
+},
+{
+"id": "_Valutazione e feedback"
+},
+{
+"id": "Registrazione _online..."
+},
+{
+"id": "_Informazioni su Sysmac Studio"
+}
+]
+}
+]

@@ -1,0 +1,525 @@
+[
+{
+"id": "_Datei",
+"items": [
+{
+"id": "_Schließen"
+},
+{
+"id": "_Speichern"
+},
+{
+"id": "Speichern _unter..."
+},
+{
+"id": "Unter _Neue Nummer speichern..."
+},
+{
+"id": "_Importieren..."
+},
+{
+"id": "_Exportieren..."
+},
+{
+"id": "Offline-_Vergleich"
+},
+{
+"id": "Seiteneinstellun_gen..."
+},
+{
+"id": "_Drucken..."
+},
+{
+"id": "P_rojekteigenschaften"
+},
+{
+"id": "_Beenden"
+}
+]
+},
+{
+"id": "_Bearbeiten",
+"items": [
+{
+"id": "_Rückgängig"
+},
+{
+"id": "_Wiederholen"
+},
+{
+"id": "_Ausschneiden"
+},
+{
+"id": "_Kopieren"
+},
+{
+"id": "_Einfügen"
+},
+{
+"id": "_Löschen"
+},
+{
+"id": "_Alle auswählen"
+},
+{
+"id": "_Suchen und Ersetzen..."
+},
+{
+"id": "Vorherige(n) suchen"
+},
+{
+"id": "Nächste(n) suchen"
+},
+{
+"id": "_Sprung..."
+},
+{
+"id": "Zu Multiview-Explorer wechseln"
+}
+]
+},
+{
+"id": "_Ansicht",
+"items": [
+{
+"id": "Multiview-Explorer"
+},
+{
+"id": "Pro_jekt-Shortcut-Ansicht"
+},
+{
+"id": "_ToolBox"
+},
+{
+"id": "_3D Visualizer"
+},
+{
+"id": "Ausgabe-_Registerseite"
+},
+{
+"id": "Über_wachungs-Registerseite"
+},
+{
+"id": "Re_gisterkarte Datenansicht (Tabelle)"
+},
+{
+"id": "_Querverweis-Registerseite"
+},
+{
+"id": "E_rstellungs-Registerseite"
+},
+{
+"id": "_Ergebnis-Registerseite für Suchen und Ersetzen"
+},
+{
+"id": "_Simulations-Fensterbereich"
+},
+{
+"id": "_Flankenüberwachung"
+},
+{
+"id": "Programmierungsgr_uppen-Registerseite"
+},
+{
+"id": "_Variablentabelle"
+},
+{
+"id": "_Variablen-Manager..."
+},
+{
+"id": "Intelligente _Projektsuche"
+},
+{
+"id": "Zuletzt geschlosse_ne Fenster"
+},
+{
+"id": "Historie _zuletzt geschlossener Fenster löschen"
+},
+{
+"id": "_Zoom"
+},
+{
+"id": "Fenster_layoutvorlagen verwalten …"
+},
+{
+"id": "Fensterlayout zurücksetzen"
+}
+]
+},
+{
+"id": "_Einfügen",
+"items": [
+{
+"id": "St_romkreisbestandteile"
+},
+{
+"id": "Gerät ableiten"
+},
+{
+"id": "_Controller"
+},
+{
+"id": "Anwendungsmanager"
+},
+{
+"id": "Sicherheitsnetzwerk-C_ontroller"
+},
+{
+"id": "_Antrieb"
+},
+{
+"id": "_HMI"
+},
+{
+"id": "M_esssensor"
+},
+{
+"id": "Bild_verarbeitender Sensor"
+},
+{
+"id": "_Slave-Terminal"
+},
+{
+"id": "_Programm"
+},
+{
+"id": "_Funktion"
+},
+{
+"id": "Funktions_block"
+},
+{
+"id": "_Achseinstellungen"
+},
+{
+"id": "Achsen_gruppen-Einstellungen"
+},
+{
+"id": "CNC-Einst_ellungen"
+},
+{
+"id": "Robotersteuerung _einrichten"
+},
+{
+"id": "CA_M-Daten-Einstellungen"
+},
+{
+"id": "Datenauf_zeichnung"
+},
+{
+"id": "_DB-Verbindungseinstellungen"
+}
+]
+},
+{
+"id": "_Projekt",
+"items": [
+{
+"id": "A_lle Programme prüfen"
+},
+{
+"id": "Au_sgewählte Programme prüfen"
+},
+{
+"id": "_Controller erstellen"
+},
+{
+"id": "Cont_roller neu erstellen"
+},
+{
+"id": "Erstellung _abbrechen"
+},
+{
+"id": "_Speichernutzung"
+},
+{
+"id": "Onlin_e-Bearbeitung"
+},
+{
+"id": "_Bibliothek"
+}
+]
+},
+{
+"id": "_Controller",
+"items": [
+{
+"id": "_Kommunikationseinrichtung..."
+},
+{
+"id": "_Gerät ändern"
+},
+{
+"id": "_Online"
+},
+{
+"id": "O_ffline"
+},
+{
+"id": "S_ynchronisieren..."
+},
+{
+"id": "Über_tragen ..."
+},
+{
+"id": "_Betriebsart"
+},
+{
+"id": "Überwachu_ng"
+},
+{
+"id": "Über_wachung anhalten"
+},
+{
+"id": "_Setzen/Rücksetzen"
+},
+{
+"id": "_Zwangsweises Aktualisieren"
+},
+{
+"id": "MC-Testla_uf"
+},
+{
+"id": "MC-Überwachungs_tabelle..."
+},
+{
+"id": "Über_wachungstabelle CNC-Koordinatensystem"
+},
+{
+"id": "S_D-Speicherkarte..."
+},
+{
+"id": "Controller-_Uhr..."
+},
+{
+"id": "Zugriffsre_cht freigeben..."
+},
+{
+"id": "C_PU-Baugruppenname aktualisieren..."
+},
+{
+"id": "Firm_wareaktualisierungsprotokoll..."
+},
+{
+"id": "S_icherheit"
+},
+{
+"id": "A_lle Speicher löschen..."
+},
+{
+"id": "Cont_roller zurücksetzen..."
+}
+]
+},
+{
+"id": "_Simulation",
+"items": [
+{
+"id": "_Ausführen"
+},
+{
+"id": "In PRO_GRAM-Betriebsart ausführen"
+},
+{
+"id": "_Pause"
+},
+{
+"id": "_Stopp"
+},
+{
+"id": "Step-Aus_führung"
+},
+{
+"id": "Step _In"
+},
+{
+"id": "Step _Out"
+},
+{
+"id": "Kontinuierliche Step-Au_sführung"
+},
+{
+"id": "Eine A_btastung ausführen"
+},
+{
+"id": "_Zur aktuellen Position springen"
+},
+{
+"id": "Haltepunkt-_Fenster"
+},
+{
+"id": "Haltepunkt setzen/lö_schen"
+},
+{
+"id": "Haltepunkt aktivieren/_deaktivieren"
+},
+{
+"id": "_Alle Haltepunkte löschen"
+},
+{
+"id": "Ka_librierung"
+},
+{
+"id": "Im Ausführungszeit-Schä_tzmodus ausführen"
+},
+{
+"id": "Alle _Istwerte von Variablen übertragen"
+},
+{
+"id": "_Mit NA-Simulator ausführen ..."
+},
+{
+"id": "_NS Integrierte Simulation starten"
+},
+{
+"id": "Integrierte Sicherheitssim_ulation"
+},
+{
+"id": "Verwenden Sie den OPC UA-Server für den Simulator"
+}
+]
+},
+{
+"id": "_Tools",
+"items": [
+{
+"id": "_Problembehandlung..."
+},
+{
+"id": "Ereignisprotokoll_anzeige ..."
+},
+{
+"id": "EtherCAT-Diagnose-/Statistikinformations-_Viewer ..."
+},
+{
+"id": "_Sicherung"
+},
+{
+"id": "_Globale Variablen exportieren"
+},
+{
+"id": "_Kommentare für Variablen und Datentypen (zum Wechseln)"
+},
+{
+"id": "Exportieren _Programm-Hash-Code..."
+},
+{
+"id": "_ST-Programm importieren..."
+},
+{
+"id": "IEC 61131-10 _XML",
+"sub": [
+{
+"id": "_Importieren..."
+}
+]
+},
+{
+"id": "IEC 62714 _AutomationML"
+},
+{
+"id": "Ergebnisse des _Motor-Dimensionierungstools importieren"
+},
+{
+"id": "SYSMAC _Gateway"
+},
+{
+"id": "_Übertragungsdaten von Konfigurationen und Einrichtung aktualisieren"
+},
+{
+"id": "Ether_Net/IP-Verbindungseinstellungen"
+},
+{
+"id": "Externe _Anwendung starten"
+},
+{
+"id": "Automatische _Wiedergabe"
+},
+{
+"id": "_Shortcut-Tasten anpassen ..."
+},
+{
+"id": "_Option..."
+}
+]
+},
+{
+"id": "_Fenster",
+"items": [
+{
+"id": "_Schließen"
+},
+{
+"id": "_Beweglich"
+},
+{
+"id": "Andoc_ken"
+},
+{
+"id": "Neue _horizontale Registerkartengruppe"
+},
+{
+"id": "Neue _vertikale Registerkartengruppe"
+},
+{
+"id": "Zur _nächsten Registerkartengruppe"
+},
+{
+"id": "Zur v_orherigen Registerkartengruppe"
+},
+{
+"id": "Alle außer _diesem schließen"
+},
+{
+"id": "Alle _Geräte außer dem aktiven schließen"
+},
+{
+"id": "A_lle schließen"
+},
+{
+"id": "Registerk_arte schließen"
+},
+{
+"id": "_Nächste Registerkarte öffnen"
+},
+{
+"id": "_Vorherige Registerkarte öffnen"
+}
+]
+},
+{
+"id": "_Hilfe",
+"items": [
+{
+"id": "_Hilfe-Inhalt"
+},
+{
+"id": "_Befehlsreferenz"
+},
+{
+"id": "_Systemdefinierte Variablenreferenz"
+},
+{
+"id": "_Tastaturbelegungsreferenz"
+},
+{
+"id": "_Manueller Download"
+},
+{
+"id": "_Videohandbuch"
+},
+{
+"id": "_Informationen werden aktualisiert"
+},
+{
+"id": "_Bewertung & Feedback"
+},
+{
+"id": "_Online-Registrierung..."
+},
+{
+"id": "_Info über Sysmac Studio"
+}
+]
+}
+]

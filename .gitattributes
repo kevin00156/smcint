@@ -1,0 +1,4 @@
+# Fixtures are compared byte for byte; git must not touch their line ends.
+tests/fixtures/** -text
+*.smc2 binary
+*.slr binary

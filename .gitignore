@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Machine-local sync state and debug output, never committed.
+sync_cache.json
+*.log
+
+# Copies smcint makes before an import, and the IDE's own.
+.smcint-backup/
+*.smc2.backup
+
+# Agent worktrees: a whole nested checkout, one `git add -A` away from being
+# committed into the repo it is a checkout of.
+.claude/worktrees/

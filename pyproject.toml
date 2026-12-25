@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smcint"
+# Read off smcint/__init__.py rather than copied here: `smcint version` prints
+# that one, and two copies of a version are one release away from disagreeing.
+dynamic = ["version"]
+description = "Sync the .st text of an OMRON Sysmac Studio project, with or without the IDE"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+smcint = "smcint.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "smcint.__version__"}
+
+[tool.setuptools]
+packages = ["smcint", "smcint.check", "smcint.cli", "smcint.ide",
+            "smcint.iecxml",
+            "smcint.project", "smcint.reach", "smcint.sim", "smcint.store",
+            "smcint.sync"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

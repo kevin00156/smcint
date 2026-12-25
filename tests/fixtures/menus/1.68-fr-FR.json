@@ -1,0 +1,525 @@
+[
+{
+"id": "_Fichier",
+"items": [
+{
+"id": "_Fermer"
+},
+{
+"id": "_Enregistrer"
+},
+{
+"id": "Enregistrer _Sous..."
+},
+{
+"id": "Enregistrer comme _nouveau numéro..."
+},
+{
+"id": "_Importer..."
+},
+{
+"id": "_Exporter..."
+},
+{
+"id": "Co_mparaison hors connexion"
+},
+{
+"id": "Paramètres de page..."
+},
+{
+"id": "_Imprimer..."
+},
+{
+"id": "Propriétés du p_rojet"
+},
+{
+"id": "_Quitter"
+}
+]
+},
+{
+"id": "_Éditer",
+"items": [
+{
+"id": "_Annuler"
+},
+{
+"id": "_Rétablir"
+},
+{
+"id": "Cou_per"
+},
+{
+"id": "_Copier"
+},
+{
+"id": "_Coller"
+},
+{
+"id": "_Supprimer"
+},
+{
+"id": "Sélectionner _Tout"
+},
+{
+"id": "_Rechercher et remplacer..."
+},
+{
+"id": "Rechercher précédent"
+},
+{
+"id": "Rechercher suivant"
+},
+{
+"id": "_Sauter..."
+},
+{
+"id": "Aller à Explorateur multivue"
+}
+]
+},
+{
+"id": "_Affichage",
+"items": [
+{
+"id": "Explorateur multivue"
+},
+{
+"id": "_Vue du raccourci de projet"
+},
+{
+"id": "_Boîte à outils"
+},
+{
+"id": "Visualiseur _3D"
+},
+{
+"id": "Page de l'onglet de sortie"
+},
+{
+"id": "Afficher la page de veille."
+},
+{
+"id": "Page de l’onglet de_Veille (Table)"
+},
+{
+"id": "Page de table de référence croisée"
+},
+{
+"id": "Page de génération d'onglet"
+},
+{
+"id": "Page d'onglet résultats de Rechercher et remplacer"
+},
+{
+"id": "_Volet de Simulation"
+},
+{
+"id": "_Surveillance différentielle"
+},
+{
+"id": "Page de l'onglet du gro_upe de programmation"
+},
+{
+"id": "_Table de variables"
+},
+{
+"id": "_Gestionnaire de variables..."
+},
+{
+"id": "Recherche de projet_Smart"
+},
+{
+"id": "Fenêtres fermées récemment"
+},
+{
+"id": "Effacer l'historique des fenêtres fermées récemment"
+},
+{
+"id": "_Zoom"
+},
+{
+"id": "Gérer les modèles de _disposition de fenêtre..."
+},
+{
+"id": "Rétablir la disposition de fenêtre"
+}
+]
+},
+{
+"id": "_Insérer",
+"items": [
+{
+"id": "Parties du circuit"
+},
+{
+"id": "Dériver le périphérique"
+},
+{
+"id": "_Contrôleur"
+},
+{
+"id": "Gestionnaire d’applications"
+},
+{
+"id": "C_ontrôleur de réseau de sécurité"
+},
+{
+"id": "_Drive"
+},
+{
+"id": "_HMI"
+},
+{
+"id": "Capteur de m_esure"
+},
+{
+"id": "Capteur de _vision"
+},
+{
+"id": "_Terminal esclave"
+},
+{
+"id": "_Programme"
+},
+{
+"id": "_Fonction"
+},
+{
+"id": "_Bloc fonction"
+},
+{
+"id": "_Paramètres de l'axe"
+},
+{
+"id": "_Paramètres du groupe d'axes"
+},
+{
+"id": "Paramètres du système d_e coordonnées CNC"
+},
+{
+"id": "Configuration du robot contre Contro_l"
+},
+{
+"id": "Paramétrage des données Ca_m"
+},
+{
+"id": "Tracé_des données"
+},
+{
+"id": "Paramètres de co_nnexion DB"
+}
+]
+},
+{
+"id": "_Projet",
+"items": [
+{
+"id": "_Vérifier tous les programmes"
+},
+{
+"id": "Vérifier_les programmes sélectionnés"
+},
+{
+"id": "_Contrôleur de génération"
+},
+{
+"id": "_Contrôleur de régénération"
+},
+{
+"id": "_Génération annulée."
+},
+{
+"id": "_Utilisation de la mémoire"
+},
+{
+"id": "Éditer _en ligne"
+},
+{
+"id": "_Bibliothèque"
+}
+]
+},
+{
+"id": "_Contrôleur",
+"items": [
+{
+"id": "_Configuration des communications..."
+},
+{
+"id": "M_odifier équipement"
+},
+{
+"id": "_En ligne"
+},
+{
+"id": "Hors ligne"
+},
+{
+"id": "S_ynchroniser..."
+},
+{
+"id": "Tr_ansférer..."
+},
+{
+"id": "_Mode"
+},
+{
+"id": "Moniteur"
+},
+{
+"id": "Arrêter la surveillance"
+},
+{
+"id": "_Initialiser/Réinitialiser"
+},
+{
+"id": "_Rafraîchissement forcé"
+},
+{
+"id": "E_xécution de test MC"
+},
+{
+"id": "Table _du moniteur MC..."
+},
+{
+"id": "_Tableau de surveillance du système de coordonnées CNC"
+},
+{
+"id": "Carte mémoire S_D..."
+},
+{
+"id": "Horlo_ge du contrôleur..."
+},
+{
+"id": "Activer les droits d'a_ccès..."
+},
+{
+"id": "M_ettre à jour le du nom de l'UC..."
+},
+{
+"id": "Journal de mise à jour du micro_programme..."
+},
+{
+"id": "S_écurité"
+},
+{
+"id": "E_ffacer toute la mémoire..."
+},
+{
+"id": "_Réinitialiser le contrôleur..."
+}
+]
+},
+{
+"id": "_Simulation",
+"items": [
+{
+"id": "_Exécution"
+},
+{
+"id": "Exécuter en mode PRO_GRAM"
+},
+{
+"id": "_Pause"
+},
+{
+"id": "_Arrêt"
+},
+{
+"id": "Exécution_ de pas"
+},
+{
+"id": "Pas _In"
+},
+{
+"id": "Pas _Out"
+},
+{
+"id": "E_xécution de pas continue"
+},
+{
+"id": "Exé_cuter un balayage"
+},
+{
+"id": "_Aller à la position actuelle"
+},
+{
+"id": "Fenêtre _du point de rupture"
+},
+{
+"id": "Définir/Effacer _le point de rupture"
+},
+{
+"id": "Activer/_Désactiver un point de rupture"
+},
+{
+"id": "Effacer _tous les points de rupture"
+},
+{
+"id": "Ca_librage"
+},
+{
+"id": "Exécution en mode d'es_timation du temps d'exécution"
+},
+{
+"id": "Transférer toutes les _valeurs actuelles des variables"
+},
+{
+"id": "Exécuter avec Si_mulateur NA..."
+},
+{
+"id": "Démarrer la _simulation intégrée NS"
+},
+{
+"id": "Simulation intégrée de sécurité"
+},
+{
+"id": "Utilisez le serveur OPC UA pour le simulateur"
+}
+]
+},
+{
+"id": "_Outils",
+"items": [
+{
+"id": "_Dépannage..."
+},
+{
+"id": "_Visionneuse Journal des événements..."
+},
+{
+"id": "_Visionneuse Informations de diagnostic/statistiques EtherCAT..."
+},
+{
+"id": "_Sauvegarder"
+},
+{
+"id": "_Exporter les variables globales"
+},
+{
+"id": "_Commentaires de types de données et de variables (pour la commutation)"
+},
+{
+"id": "Exporter le code de hachage du _programme..."
+},
+{
+"id": "_Importer le programme ST..."
+},
+{
+"id": "IEC 61131-10 _XML",
+"sub": [
+{
+"id": "_Importer..."
+}
+]
+},
+{
+"id": "IEC 62714 _AutomationML"
+},
+{
+"id": "Importer les résultats de l'outil de dimensionnement du _moteur"
+},
+{
+"id": "SYSMAC _Gateway"
+},
+{
+"id": "_Mettrez à jour les données de transfert des configurations et de l'installation"
+},
+{
+"id": "Paramètres de connexion Ether_Net/IP"
+},
+{
+"id": "Exécution d'une app_lication externe"
+},
+{
+"id": "Lecture d’automatisatio_n"
+},
+{
+"id": "Personnaliser _Raccourcis clavier..."
+},
+{
+"id": "_Option..."
+}
+]
+},
+{
+"id": "_Fenêtre",
+"items": [
+{
+"id": "_Fermer"
+},
+{
+"id": "_Flottant"
+},
+{
+"id": "_Ancrer"
+},
+{
+"id": "Nouveau _Groupe d’onglets horizontaux"
+},
+{
+"id": "Nouveau _Groupe d’onglets verticaux"
+},
+{
+"id": "Déplacer vers _Groupe d’onglets suivant"
+},
+{
+"id": "Déplacer vers _Groupe d’onglets précédent"
+},
+{
+"id": "Fermer tout _Sauf"
+},
+{
+"id": "Fermer tout sauf _Périphérique actif"
+},
+{
+"id": "Fermer tout_"
+},
+{
+"id": "Fermer _Onglet"
+},
+{
+"id": "Ouvrir _Onglet suivant"
+},
+{
+"id": "Ouvrir _Onglet précédant"
+}
+]
+},
+{
+"id": "_Aide",
+"items": [
+{
+"id": "_Contenu de l'aide"
+},
+{
+"id": "_Référence d'instruction"
+},
+{
+"id": "_Référence de variable définie par le système"
+},
+{
+"id": "_Référence de configuration du clavier"
+},
+{
+"id": "_Téléchargement manuel"
+},
+{
+"id": "_Manuel vidéo"
+},
+{
+"id": "_Informations de mise à niveau"
+},
+{
+"id": "_Notation & Feedback"
+},
+{
+"id": "_Enregistrement en ligne..."
+},
+{
+"id": "_À propos de Sysmac Studio"
+}
+]
+}
+]
